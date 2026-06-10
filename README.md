@@ -3,6 +3,16 @@ Hi, I'm Tanaka Cheryl! <br/>
 Software Developer | Control Systems & Automation | PLC, SCADA & Mechatronics
 </h1>
 
+
+# 🚀 About Me
+
+
+- 🎓 Graduate of Computer Engineering & Mechatronics — University of Economy in Bydgoszcz, Poland
+- 💻 Software Engineering, Backend Development, AI & Machine Learning
+- 🤖 Automation, Robotics, Embedded Systems & Control Engineering
+- 🔬 Interested in research and innovation at the intersection of AI, robotics, and cyber-physical systems
+- 🤝 Open to collaborations, research opportunities, and impactful technology projects
+  
 <h2>👨‍💻 Software Development Projects:</h2>
 
 - [Digital Library Management System](https://github.com/tanakacheryl/DigitalLibrary )
